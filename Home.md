@@ -9,7 +9,7 @@ Red social para compartir entre amigos ubicación en tiempo real, lugares de int
 * Compartir ubicación como evento/lugar de interés durante x periodos de tiempo
 * Compartir ubicación y notificar a usuarios seleccionados/grupos de amigos
 * Añadir fotos/vídeos/notas de voz a ubicaciones
-* Iconos dinámicos en el mapa(si está corriendo un monigote corriendo, si va en coche cambiar a un coche)
+* Iconos dinámicos en el mapa (si está corriendo un monigote corriendo, si va en coche cambiar a un coche)
 * Timeline de eventos
 
 ### Funcionalidades no críticas

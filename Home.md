@@ -26,3 +26,4 @@ Red social para compartir entre amigos ubicación en tiempo real, lugares de int
 
 ### Canal de comunicación
 * Grupo de whatsapp
+* Drive para compartir documentos

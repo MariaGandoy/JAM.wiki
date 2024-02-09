@@ -16,6 +16,7 @@ Red social para compartir entre amigos ubicación en tiempo real, lugares de int
 * Realidad aumentada para ubicar a tus amigos/sus publicaciones desde la cámara (Unity)
 * Añadir canciones a ubicaciones (conexión con spotify)
 * Agitar para enviar notificación de emergencia
+* Visualizar multimedia compartida por un usuario en el mapa al seleccionar la foto de perfil desde timeline (similar a las historias de instagram)
 
 ### Roles
 * CEO - Joel Sánchez Rúas

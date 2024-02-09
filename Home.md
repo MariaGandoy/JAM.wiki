@@ -19,9 +19,9 @@ Red social para compartir entre amigos ubicación en tiempo real, lugares de int
 
 ### Roles
 * CEO - Joel Sánchez Rúas
-* COO- Juan Toirán Freire
-* CTO- Ángela Martín García
-* CXO- María Gandoy López
+* COO - Juan Toirán Freire
+* CTO - Ángela Martín García
+* CXO - María Gandoy López
 
 ### Canal de comunicación
 * Grupo de whatsapp

@@ -2,6 +2,7 @@
 Red social para compartir entre amigos ubicación en tiempo real, lugares de interés y multimedia asignada a ubicación entre otras funcionalidades. 
 
 ### Funcionalidades básicas
+* Gestión de usuarios (login con cuenta de google)
 * Activar/desactivar compartir ubicación
 * Compartir ubicación con amigos a tiempo real
 * Crear círculos de amigos

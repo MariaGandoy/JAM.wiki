@@ -1,6 +1,7 @@
 ### Descripción
+Red social para compartir entre amigos ubicación en tiempo real, lugares de interés y multimedia asignada a ubicación entre otras funcionalidades. 
 
-### Funcionalidades
+### Funcionalidades básicas
 * Activar/desactivar compartir ubicación
 * Compartir ubicación con amigos a tiempo real
 * Crear círculos de amigos
@@ -12,6 +13,8 @@
 * Realidad aumentada para ubicar a tus amigos/ sus publicaciones desde la cámara (mirar de usar unity)
 * Agitar para enviar notificación de emergencia
 * Timeline de eventos
+
+### Funcionalidades no críticas
 
 ### Roles
 * CEO - Joel Sánchez Rúas

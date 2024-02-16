@@ -17,13 +17,13 @@ Aplicación utiliza datos de ubicación del GPS para localizar la ubicación de 
 <img src="https://github.com/MariaGandoy/JAM/assets/72011719/53f4b11d-fc6b-4093-aee4-94d69bb659d6" width="200" height="400" style="padding: 5px">
 
 <div style="text-align: center;">
-    <div style="display: inline-block; margin: 0 10px;">
+    <div style="display: inline-flex; margin: 0 10px;">
         <img src="https://github.com/MariaGandoy/JAM/assets/72011719/bcae6f64-c8b9-4cc9-ae2f-ffc451e6bfdf" width="200" height="400" style="padding: 5px">
     </div>
-    <div style="display: inline-block; margin: 0 10px;">
+    <div style="display: inline-flex; margin: 0 10px;">
 <img src="https://github.com/MariaGandoy/JAM/assets/72011719/2687f397-8824-4650-9f8e-9f9f2a4f58a0" width="200" height="400" style="padding: 5px">
     </div>
-    <div style="display: inline-block; margin: 0 10px;">
+    <div style="display: inline-flex; margin: 0 10px;">
 <img src="https://github.com/MariaGandoy/JAM/assets/72011719/53f4b11d-fc6b-4093-aee4-94d69bb659d6" width="200" height="400" style="padding: 5px">
     </div>
 </div>

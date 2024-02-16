@@ -3,21 +3,22 @@ Red social para compartir entre amigos ubicación en tiempo real, lugares de int
 
 ### Funcionalidades básicas
 * Gestión de usuarios (login con cuenta de google)
-* Activar/desactivar compartir ubicación
-* Compartir ubicación con amigos a tiempo real
-* Crear círculos de amigos
-* Leyenda con listado checkbox en el mapa para visualizar elementos (visualizar ubicación de amigos, visualizar puntos donde se ha compartido elementos multimedia, visualizar “eventos”, etc)
-* Compartir ubicación como evento/lugar de interés durante x periodos de tiempo
-* Compartir ubicación y notificar a usuarios seleccionados/grupos de amigos
-* Añadir fotos/vídeos/notas de voz a ubicaciones
-* Iconos dinámicos en el mapa (si está corriendo un monigote corriendo, si va en coche cambiar a un coche)
-* Timeline de eventos
+* Solicitar permisos y activación la ubicación.
+* Desactivar ubicación.
+* Compartir ubicación con amigos a tiempo real.
+* Crear círculos de "amigos".
+* Leyenda con listado checkboxes en el mapa para visualizar los diferentes elementos (visualizar ubicación de amigos, visualizar puntos donde se ha compartido elementos multimedia, visualizar “eventos”, etc).
+* Compartir ubicación de un evento o lugar de interés durante un periodo de tiempo.
+* Compartir ubicación y notificar a usuarios seleccionados o grupos de amigos.
+* Añadir fotos, vídeos o notas de voz si es posible a las distintas ubicaciones.
+* Iconos dinámicos en el mapa (si está corriendo un icono corriendo, si va en coche cambiar el icono a un coche).
+* Timeline de eventos.
 
 ### Funcionalidades no críticas
-* Realidad aumentada para ubicar a tus amigos/sus publicaciones desde la cámara (Unity)
-* Añadir canciones a ubicaciones (conexión con spotify)
-* Agitar para enviar notificación de emergencia
-* Visualizar multimedia compartida por un usuario en el mapa al seleccionar la foto de perfil desde timeline (similar a las historias de instagram)
+* Realidad aumentada para ubicar a tus amigos o sus publicaciones desde la cámara (Unity).
+* Añadir canciones a ubicaciones (conexión con spotify).
+* Agitar para enviar notificación de emergencia.
+* Visualizar multimedia compartida por un usuario en el mapa al seleccionar la foto de perfil desde timeline (similar a las historias de instagram).
 
 ### Roles
 * CEO - Joel Sánchez Rúas
@@ -26,5 +27,5 @@ Red social para compartir entre amigos ubicación en tiempo real, lugares de int
 * CXO - María Gandoy López
 
 ### Canal de comunicación
-* Grupo de whatsapp
+* Grupo de WhatsApp
 * Drive para compartir documentos

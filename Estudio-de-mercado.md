@@ -14,6 +14,10 @@ Aplicación utiliza datos de ubicación del GPS para localizar la ubicación de 
 
 <img src="https://github.com/MariaGandoy/JAM/assets/72011719/bcae6f64-c8b9-4cc9-ae2f-ffc451e6bfdf" alt="AU-key-feature-map-min" width="200" height="100">
 
+<img src="https://github.com/MariaGandoy/JAM/assets/72011719/2687f397-8824-4650-9f8e-9f9f2a4f58a0" alt="AU-key-feature-alerts-min" width="200" height="100">
+
+
+
 Disponible en: [Life360](https://play.google.com/store/apps/details?id=com.life360.android.safetymapd&pcampaignid=web_share)
 
 ### iSharing 

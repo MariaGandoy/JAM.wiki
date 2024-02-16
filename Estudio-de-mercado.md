@@ -12,9 +12,9 @@ Aplicación utiliza datos de ubicación del GPS para localizar la ubicación de 
 * Mejorar la seguridad al conducir con información después de cada viaje.
 * Muestra el nivel de batería de cada miembro del Círculo y enviar una alerta cuando el nivel de batería de un miembro del Círculo es bajo, para que puedas descansar con tranquilidad
 
-<img src="https://github.com/MariaGandoy/JAM/assets/72011719/bcae6f64-c8b9-4cc9-ae2f-ffc451e6bfdf" alt="AU-key-feature-map-min" width="200" height="300">
+<img src="https://github.com/MariaGandoy/JAM/assets/72011719/bcae6f64-c8b9-4cc9-ae2f-ffc451e6bfdf" alt="AU-key-feature-map-min" width="200" height="400">
 
-<img src="https://github.com/MariaGandoy/JAM/assets/72011719/2687f397-8824-4650-9f8e-9f9f2a4f58a0" alt="AU-key-feature-alerts-min" width="200" height="300">
+<img src="https://github.com/MariaGandoy/JAM/assets/72011719/2687f397-8824-4650-9f8e-9f9f2a4f58a0" alt="AU-key-feature-alerts-min" width="200" height="400">
 
 
 

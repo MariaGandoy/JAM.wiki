@@ -50,4 +50,5 @@ Snapchat es una red social que permite a los usuarios enviar y recibir fotos y v
 
 Disponible en: [Snapchat](https://play.google.com/store/apps/details?id=com.snapchat.android&hl=es&gl=US)
 
+## Ventaja competitiva
 

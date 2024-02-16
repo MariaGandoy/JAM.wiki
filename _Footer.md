@@ -1,3 +1,4 @@
+# Target de la aplicación
 ### La aplicación podrá ser utilizada por cualquier tipo de persona independientemente de su género, edad y estatus socioeconómico, aunque principalmente nos dirigimos a gente joven de no más de 35 años. Prevemos dos tipos de usos que se le puede dar a la aplicación, y por tanto dos clases de usuario posibles:
 ### 1. Un posible enfoque es el de **red social**. La idea sería utilizarla para mantenerte conectado con tus familiares, amigos y/o conocidos, poderles recomendar lugares, saber dónde se encuentran en cada momento...
 ### 2. Otro posible enfoque es el de **seguridad**. Utilizar la aplicación, por parte de los responsables, para monitorizar los movimientos y la ubicación de gente dependiente, como podrían ser niños o gente anciana.

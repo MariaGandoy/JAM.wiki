@@ -45,7 +45,7 @@ Google Family Link es una app de control parental que te ayuda a proteger a tu f
 * Recibir notificaciones y alertas; por ejemplo, cuando tus hijos llegan o se van de algún sitio. 
 * Permite hacer sonar sus dispositivos y ver cuánta batería les queda.
 
-<img src="https://github.com/MariaGandoy/JAM/assets/72011719/e28205a7-4c41-4bee-ba68-7d710d63a3f8" style="padding: 5px">
+<img src="https://github.com/MariaGandoy/JAM/assets/72011719/e28205a7-4c41-4bee-ba68-7d710d63a3f8" width="500" height="400" style="padding: 5px">
 
 Disponible en: [Google Family Link](https://play.google.com/store/apps/details?id=com.google.android.apps.kids.familylink&hl=es&gl=US)
 

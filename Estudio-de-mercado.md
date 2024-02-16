@@ -28,9 +28,25 @@ Localizador GPS familiar diseñado para la seguridad de los niños y la tranquil
 
 Disponible en: [iSharing](https://play.google.com/store/apps/details?id=com.isharing.isharing&hl=es&gl=US)
 
+
+# Google Family Link
+
+Google Family Link es una app de control parental que te ayuda a proteger a tu familia en Internet. Con esta aplicación puedes saber qué uso le dan tus hijos a su dispositivo, ver su ubicación, gestionar ajustes de privacidad y más. En relación a la ubicación incluye como funcionalidades: 
+
+* Permitir localizar a tus hijos en un mapa siempre que lleven su dispositivo.
+* Recibir notificaciones y alertas; por ejemplo, cuando tus hijos llegan o se van de algún sitio. 
+* Permite hacer sonar sus dispositivos y ver cuánta batería les queda.
+
+Disponible en: [Google Family Link](https://play.google.com/store/apps/details?id=com.google.android.apps.kids.familylink&hl=es&gl=US)
+
 # Snapchat
 
-![unnamed](https://github.com/MariaGandoy/JAM/assets/72011719/54355f68-3520-46d6-a2e7-aa0704ebd694)
+Snapchat es una red social que permite a los usuarios enviar y recibir fotos y vídeos efímeros. Permite ubicar amigos en un mapa, que incluye las siguientes funcionalidades:
+
+* Muestra tu ubicación y las ubicaciones de todos tus amigos.
+* Modo fantasma para bloquear compartir la ubicación.
+* Bitmoji personalizado para reflejar lo que estás haciendo.
+* Mostrar lugares populares cerca de tu ubicación. Hacer click en una ubicación permite acceder a detalles como horarios de apertura, horarios populares para visitar e información de contacto.
 
 Disponible en: [Snapchat](https://play.google.com/store/apps/details?id=com.snapchat.android&hl=es&gl=US)
 

@@ -32,6 +32,8 @@ Localizador GPS familiar diseñado para la seguridad de los niños y la tranquil
 * Convertir tu teléfono en un walkie-talkie con el buscador iSharing y mensajes de voz gratuitos.
 * Historial del paradero de los miembros de tu familia durante un máximo de 90 días.
 
+<img src="https://github.com/MariaGandoy/JAM/assets/72011719/12ab12d1-9db2-4abc-8f04-799f67d1c89f" width="200" height="400" style="padding: 5px">
+
 Disponible en: [iSharing](https://play.google.com/store/apps/details?id=com.isharing.isharing&hl=es&gl=US)
 
 

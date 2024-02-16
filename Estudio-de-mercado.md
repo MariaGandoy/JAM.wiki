@@ -41,7 +41,7 @@ Disponible en: [Google Family Link](https://play.google.com/store/apps/details?i
 
 ### Snapchat
 
-Snapchat es una red social que permite a los usuarios enviar y recibir fotos y vídeos efímeros. Permite ubicar amigos en un mapa, que incluye las siguientes funcionalidades:
+Snapchat es una red social que permite a los usuarios enviar y recibir fotos y vídeos efímeros. Permite ubicar amigos en un mapa (Snap Map), que incluye las siguientes funcionalidades:
 
 * Muestra tu ubicación y las ubicaciones de todos tus amigos.
 * Modo fantasma para bloquear compartir la ubicación.

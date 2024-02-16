@@ -12,4 +12,4 @@ Aplicación utiliza datos de ubicación del GPS para localizar la ubicación de 
 * Mejorar la seguridad al conducir con información después de cada viaje.
 * Muestra el nivel de batería de cada miembro del Círculo y enviar una alerta cuando el nivel de batería de un miembro del Círculo es bajo, para que puedas descansar con tranquilidad
 
-Disponible en: https://www.life360.com/intl/
+Disponible en: [https://play.google.com/store/apps/details?id=com.life360.android.safetymapd&pcampaignid=web_share](Life360)

@@ -58,6 +58,8 @@ Snapchat es una red social que permite a los usuarios enviar y recibir fotos y v
 * Bitmoji personalizado para reflejar lo que estás haciendo.
 * Mostrar lugares populares cerca de tu ubicación. Hacer click en una ubicación permite acceder a detalles como horarios de apertura, horarios populares para visitar e información de contacto.
 
+<img src="https://github.com/MariaGandoy/JAM/assets/72011719/e7ec046e-b427-4b5a-b29e-9b7109af1575" style="padding: 5px">
+
 Disponible en: [Snapchat](https://play.google.com/store/apps/details?id=com.snapchat.android&hl=es&gl=US)
 
 ## Ventaja competitiva

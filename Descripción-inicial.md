@@ -22,9 +22,25 @@ Red social para compartir entre amigos ubicación en tiempo real, lugares de int
 
 ### Roles
 * CEO - Joel Sánchez Rúas
+
+    <u>Funcionalidades:</u>
+
 * COO - Juan Toirán Freire
+
+    <u>Funcionalidades:</u>
+
 * CTO - Ángela Martín García
+
+    <u>Funcionalidades:</u>
+
 * CXO - María Gandoy López
+
+    <u>Funcionalidades:</u>
+
+
+<u>Funcionalidades grupales:</u>
+
+* Todas las relativas al correcto funcionamiento del mapa y la gestión de sus eventos
 
 ### Canal de comunicación
 * Grupo de WhatsApp

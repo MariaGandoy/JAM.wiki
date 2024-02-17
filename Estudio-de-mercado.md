@@ -12,12 +12,9 @@ Aplicación utiliza datos de ubicación del GPS para localizar la ubicación de 
 * Mejorar la seguridad al conducir con información después de cada viaje.
 * Muestra el nivel de batería de cada miembro del Círculo y enviar una alerta cuando el nivel de batería de un miembro del Círculo es bajo, para que puedas descansar con tranquilidad
 
-<div style="text-align: center;">
-    <img src="https://github.com/MariaGandoy/JAM/assets/72011719/bcae6f64-c8b9-4cc9-ae2f-ffc451e6bfdf" width="200" height="400" style="display: inline-block; padding: 5px;">
-    <img src="https://github.com/MariaGandoy/JAM/assets/72011719/2687f397-8824-4650-9f8e-9f9f2a4f58a0" width="200" height="400" style="display: inline-block; padding: 5px;">
-    <img src="https://github.com/MariaGandoy/JAM/assets/72011719/53f4b11d-fc6b-4093-aee4-94d69bb659d6" width="200" height="400" style="display: inline-block; padding: 5px;">
-</div>
-
+<img src="https://github.com/MariaGandoy/JAM/assets/72011719/bcae6f64-c8b9-4cc9-ae2f-ffc451e6bfdf" width="200" height="400" style="padding: 5px">
+<img src="https://github.com/MariaGandoy/JAM/assets/72011719/2687f397-8824-4650-9f8e-9f9f2a4f58a0" width="200" height="400" style="padding: 5px">
+<img src="https://github.com/MariaGandoy/JAM/assets/72011719/53f4b11d-fc6b-4093-aee4-94d69bb659d6" width="200" height="400" style="padding: 5px">
 
 Disponible en: [Life360](https://play.google.com/store/apps/details?id=com.life360.android.safetymapd&pcampaignid=web_share)
 
@@ -33,7 +30,7 @@ Localizador GPS familiar diseñado para la seguridad de los niños y la tranquil
 * Convertir tu teléfono en un walkie-talkie con el buscador iSharing y mensajes de voz gratuitos.
 * Historial del paradero de los miembros de tu familia durante un máximo de 90 días.
 
-<img src="https://github.com/MariaGandoy/JAM/assets/72011719/12ab12d1-9db2-4abc-8f04-799f67d1c89f" style="padding: 5px">
+<img src="https://github.com/MariaGandoy/JAM/assets/72011719/12ab12d1-9db2-4abc-8f04-799f67d1c89f" style="text-align: center; padding: 5px;">
 
 Disponible en: [iSharing](https://play.google.com/store/apps/details?id=com.isharing.isharing&hl=es&gl=US)
 

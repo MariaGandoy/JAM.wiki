@@ -68,5 +68,11 @@ Las aplicaciones mencionadas comparten muchas de las funcionalidades que se quie
 
 Se ha observado también que la mayoría de estas aplicaciones ofrecen versiones gratuitas con funcionalidades básicas que pueden no incluir todas las previamente mencionadas, ofreciendo la opción de suscripciones premium para desbloquear funcionalidades adicionales.
 
-Por todo lo mencionado se considera que hay una oportunidad de negocio: crear una aplicación dedicada al seguimiento en tiempo real de personas cercanas, con un fuerte enfoque en la interacción social, mientras se integran las funciones de seguridad que ofrecen otras aplicaciones.
+> Oportunidad en la Fusión de Funcionalidades de Seguridad y Social en Aplicaciones de Seguimiento en Tiempo Real
+
+Por todo lo mencionado se considera que hay una oportunidad de negocio: crear una aplicación dedicada al seguimiento en tiempo real de personas cercanas, con un fuerte enfoque en la interacción social, mientras se integran las funciones de seguridad que ofrecen otras aplicaciones. Se consigue así atraer a una amplia variedad de usuarios sin tener una aplicación demasiado general en términos de las funcionalidades que ofrece.
+
+Para fomentar la captación de clientes, en una fase inicial nos enfocaremos en ofrecer acceso ilimitado a todos los servicios principales de la aplicación. Se podrían implementar estrategias de promoción y marketing a través de redes sociales, por ejemplo mediante colaboraciones con influencers. Una vez consolidada la base de usuarios de la aplicación, se pasaría a una segunda fase dedicada a integrar nuevas funcionalidades de pago dirigidas a mejorar la experiencia del usuario.
+
+
 

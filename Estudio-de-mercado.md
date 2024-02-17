@@ -5,6 +5,7 @@
 Aplicación utiliza datos de ubicación del GPS para localizar la ubicación de familiares y amigos. Sus funcionalidades incluyen:
 
 * Ver la ubicación en tiempo real de tus amigos y familiares en un mapa privado.
+* Creación de círculos familiares para mantener a todos los miembros de la familia conectados.
 * Recibir alertas cuando tus seres queridos lleguen o salgan de casa, trabajo o escuela.
 * Envía una alerta de ayuda silenciosa con tu ubicación a tu Círculo y a tus contactos de emergencia
 * Compartir fotos y mensajes de texto con nuestra función de chat seguro y privado.
@@ -23,14 +24,15 @@ Disponible en: [Life360](https://play.google.com/store/apps/details?id=com.life3
 Localizador GPS familiar diseñado para la seguridad de los niños y la tranquilidad de los padres. Sus funcionalidades incluyen:
 
 * Ver la ubicación en tiempo real de los miembros de la familia en un mapa privado.
+* Creación de círculos de confianza con familiares, amigos cercanos o colegas
 * Recibir alertas en tiempo real cuando un miembro de la familia llega a un destino o lo abandona.
 * Recibir notificaciones automáticas cuando un miembro de la familia esté cerca.
 * Localizador de teléfonos robados o perdidos.
 * Agitar el teléfono para enviar la alerta de pánico en una situación de emergencia.
-* Convertir tu teléfono en un walkie-talkie con el buscador iSharing y mensajes de voz gratuitos.
+* Posibilidad de establecer límites geográficos en el mapa, y recibir notificaciones cuando un miembro de su círculo entre o salga de estas áreas designadas.
 * Historial del paradero de los miembros de tu familia durante un máximo de 90 días.
 
-<img src="https://github.com/MariaGandoy/JAM/assets/72011719/12ab12d1-9db2-4abc-8f04-799f67d1c89f" style="text-align: center; padding: 5px;">
+<img src="https://github.com/MariaGandoy/JAM/assets/72011719/12ab12d1-9db2-4abc-8f04-799f67d1c89f" style="padding: 5px">
 
 Disponible en: [iSharing](https://play.google.com/store/apps/details?id=com.isharing.isharing&hl=es&gl=US)
 
@@ -49,9 +51,9 @@ Disponible en: [Google Family Link](https://play.google.com/store/apps/details?i
 
 ### Snapchat
 
-Snapchat es una red social que permite a los usuarios enviar y recibir fotos y vídeos efímeros. Permite ubicar amigos en un mapa (Snap Map), que incluye las siguientes funcionalidades:
+Snapchat es una red social que permite a los usuarios enviar y recibir fotos y vídeos efímeros. Actualmente incluye el denominado Snap Map, una función dentro de la aplicación que permite a los usuarios compartir su ubicación con amigos y ver dónde se encuentran sus amigos en un mapa interactivo. Incluye las siguientes funcionalidades:
 
-* Muestra tu ubicación y las ubicaciones de todos tus amigos.
+* Muestra tu ubicación y las ubicaciones de todos tus amigos que hayan optado por compartir su ubicación.
 * Modo fantasma para bloquear compartir la ubicación.
 * Bitmoji personalizado para reflejar lo que estás haciendo.
 * Mostrar lugares populares cerca de tu ubicación. Hacer click en una ubicación permite acceder a detalles como horarios de apertura, horarios populares para visitar e información de contacto.
@@ -62,4 +64,9 @@ Disponible en: [Snapchat](https://play.google.com/store/apps/details?id=com.snap
 
 ## Ventaja competitiva
 
-Se ha observado que la mayoría de aplicaciones móviles enfocadas a compartir ubicación en tiempo real están enfocadas hacía la gestión de seguridad ... 
+Las aplicaciones mencionadas comparten muchas de las funcionalidades que se quieren implementar en la aplicación a desarrollar, si bien se ha observado que la mayoría se centran en el control parental y la seguridad. Snap Map es la única que incluye el enfoque de interacción social que se pretende conseguir con nuestra aplicación, si bien al ser una funcionalidad adicional de una conocida aplicación de mensajería puede carecer de atención para los usuarios al no ser el foco principal de la aplicación Snapchat.
+
+Se ha observado también que la mayoría de estas aplicaciones ofrecen versiones gratuitas con funcionalidades básicas que pueden no incluir todas las previamente mencionadas, ofreciendo la opción de suscripciones premium para desbloquear funcionalidades adicionales.
+
+Por todo lo mencionado se considera que hay una oportunidad de negocio: crear una aplicación dedicada al seguimiento en tiempo real de personas cercanas, con un fuerte enfoque en la interacción social, mientras se integran las funciones de seguridad que ofrecen otras aplicaciones.
+

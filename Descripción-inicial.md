@@ -23,19 +23,19 @@ Red social para compartir entre amigos ubicación en tiempo real, lugares de int
 ### Roles
 * CEO - Joel Sánchez Rúas
 
-    <u>Funcionalidades:</u>
+    <u>Funcionalidades:</u> Gestión de usuarios, Notificación de emergencia.
 
 * COO - Juan Toirán Freire
 
-    <u>Funcionalidades:</u>
+    <u>Funcionalidades:</u> Crear círculos de "amigos", Timeline de eventos.
 
 * CTO - Ángela Martín García
 
-    <u>Funcionalidades:</u>
+    <u>Funcionalidades:</u> Gestión multimedia, Realidad aumentada.
 
 * CXO - María Gandoy López
 
-    <u>Funcionalidades:</u>
+    <u>Funcionalidades:</u> Notificaciones, Activar/Desactivar compartir ubicación.
 
 
 <u>Funcionalidades grupales:</u>

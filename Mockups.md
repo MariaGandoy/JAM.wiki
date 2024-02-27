@@ -1,3 +1,14 @@
-# Mockup a Mano
+## Mockups iniciales a mano
 
-# Mockup en _____
+![mockups_papel](https://github.com/MariaGandoy/JAM/assets/72011719/554c6f87-9250-4fff-a7e5-68ccdfb90907)
+
+## Mockups iniciales formato digital
+
+## Colores
+
+Gama de colores para el diseño de la aplicación: #036463, #99E1BC, #F2F2E9, #FFE390, #FC7A60
+![colores](https://github.com/MariaGandoy/JAM/assets/72011719/16e4d863-6b57-4c0c-b286-ec7d034a41e4)
+
+## Logo
+
+![logo](https://github.com/MariaGandoy/JAM/assets/72011719/c3b69c7f-dd36-45fb-87aa-8e9cf69ebfe6)

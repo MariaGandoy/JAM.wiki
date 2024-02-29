@@ -12,4 +12,6 @@ Gama de colores para el diseño de la aplicación: #036463, #99E1BC, #F2F2E9, #F
 ![mockups_papel](https://github.com/MariaGandoy/JAM/assets/72011719/554c6f87-9250-4fff-a7e5-68ccdfb90907)
 
 ## Mockups iniciales formato digital (balsamiq)
-[SocialMap.pdf](https://github.com/MariaGandoy/JAM/files/14450556/SocialMap.pdf)
+
+Dejamos a continuación las imágenes de los mockups y un pdf dónde están los botones linkados para apreciar mejor el flujo entre pantallas.
+[SocialMap.pdf](https://github.com/MariaGandoy/JAM/files/14450556

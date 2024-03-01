@@ -1,0 +1,13 @@
+- sing in: joel
+- sing in account: juan  
+- sing up: maria
+- mapas: 
+  - map: angela 
+  - map event: angela
+  - map friend: angela
+  - add event: angela
+  - map legend select: angela
+- camera:
+- timeline:
+- profile:
+- add friends: 

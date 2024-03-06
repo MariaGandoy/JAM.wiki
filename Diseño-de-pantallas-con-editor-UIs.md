@@ -10,4 +10,4 @@
 - camera:
 - timeline:
 - profile: maria
-- add friends: 
+- add friends: maria

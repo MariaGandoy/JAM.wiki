@@ -17,6 +17,8 @@ En esta página se encuentran las pantallas de la aplicación diseñadas utiliza
 <img src="https://github.com/MariaGandoy/JAM/assets/72011719/06630eaa-8a52-49de-af6b-a7928ba61c16" width="480" height="400" style="padding: 5px">
 <img src="https://github.com/MariaGandoy/JAM/assets/72011719/1e90e2d1-bd78-4a60-bc20-3fbd6b0405a2" width="480" height="400" style="padding: 5px">
 
+(*) Los marcadores, ventanas de información del mapa y leyenda del mismo se gestionarán con la API de Google Maps, por lo que no se han incluido a nivel de diseño con Android Studio.
+
 * Camera:
 
 <img src="https://github.com/MariaGandoy/JAM/assets/72130485/2b7fc840-a53b-4bcf-bf4e-8d1fdfbf7be4" width="480" height="400" style="padding: 5px">

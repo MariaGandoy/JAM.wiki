@@ -13,7 +13,8 @@
   - map legend select: Ángela
 - camera: Juan
 
-![image](https://github.com/MariaGandoy/JAM/assets/72130485/a653c257-26b1-48e0-8142-2ed83a490a35)
+![image](https://github.com/MariaGandoy/JAM/assets/72130485/2b7fc840-a53b-4bcf-bf4e-8d1fdfbf7be4)
+
 
 - timeline: Joel
 - profile: María

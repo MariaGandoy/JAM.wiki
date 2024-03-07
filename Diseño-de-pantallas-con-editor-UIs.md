@@ -7,7 +7,7 @@
   - map friend: angela
   - add event: angela
   - map legend select: angela
-- camera:
-- timeline:
+- camera: Juan
+- timeline: Joel
 - profile: maria
 - add friends: maria

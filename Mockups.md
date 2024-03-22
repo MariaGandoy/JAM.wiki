@@ -15,3 +15,7 @@ Gama de colores para el diseño de la aplicación: #036463, #99E1BC, #F2F2E9, #F
 
 Dejamos a continuación las imágenes de los mockups en un pdf dónde están los botones linkados para apreciar mejor el flujo entre pantallas.
 [SocialMap.pdf](https://github.com/MariaGandoy/JAM/files/14450740/SocialMap.pdf)
+
+## Mockups iniciales formato digital para Tablet (balsamiq)
+Dejamos a continuación las imágenes de los mockups adaptados para Tablet en un pdf con los botones linkados.
+[SocialMap_Tablet.pdf](https://github.com/MariaGandoy/JAM/files/14725041/SocialMap_Tablet.pdf)

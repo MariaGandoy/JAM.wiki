@@ -10,6 +10,6 @@ La aplicación incluirá un servicio de localización que se encargará de manej
 
 Actualmente LocationService se encuentra en una versión incial de su implementación, ya que no se persisten los datos de los usuarios por lo que no es posible conocer la ubicación de dispositivos que nos sean el propio. El modo de interacción del servicio con el usuario será por medio de actualizaciones visuales en el mapa. 
 
-## Servicio de Localización (LocationService.kt)
+## Servicio de almacenamiento 
 
 Servicio responsable de almacenar datos de los usuarios empleando Firebase.

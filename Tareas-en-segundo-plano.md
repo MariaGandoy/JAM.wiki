@@ -12,4 +12,4 @@ Actualmente LocationService se encuentra en una versión incial de su implementa
 
 ## Servicio de almacenamiento 
 
-Servicio responsable de almacenar datos de los usuarios empleando Firebase.
+La aplicación mantendrá una comunicación con Firebase, en dónde se delegarán distintas funcionalidades, siendo así el servicio responsable de almacenar datos de los usuarios y distintas entidades.

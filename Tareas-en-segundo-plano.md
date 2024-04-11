@@ -1,3 +1,5 @@
+A continuación de definen las tareas en segundo plano relevantes que se contemplan actualmente.
+
 ## Servicio de Localización (LocationService.kt)
 
 La aplicación incluirá un servicio de localización que se encargará de manejar y obtener las ubicaciones en tiempo real del dispositivo. Se empleará Google Play Services para obtener la ubicación de manera precisa y se manejará la solicitud de permisos por parte del usuario para controlar la actividad del servicio. Se emplearán los siguientes elementos para su implementación:

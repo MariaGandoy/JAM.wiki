@@ -8,7 +8,7 @@ La aplicación incluirá un servicio de localización que se encargará de manej
 - LocationCallback: Recibir notificaciones cada vez que haya una actualización de la ubicación del dispositivo.
 - LocationBroadcastReceiver.kt : Receptor de transmisión local que se encargará de enviar las actualizaciones de ubicación a los fragmentos que lo precisen (mapa, timeline, historial de usuario).
 
-Actualmente LocationService se encuentra en una versión incial de su implementación, ya que no se persisten los datos de los usuarios por lo que no es posible conocer la ubicación de dispositivos que nos sean el propio. El modo de interacción del servicio con el usuario será por medio de actualizaciones visuales en el mapa. 
+Actualmente LocationService se encuentra en una versión incial de su implementación, ya que no se persisten los datos de los usuarios por lo que no es posible conocer la ubicación de dispositivos que nos sean el propio. El modo de interacción del servicio con el usuario será por medio de actualizaciones visuales en el mapa y notificaciones de nuevos posts en la timeline así como en el historial propio de cada vista de usuario. 
 
 ## Servicio de almacenamiento 
 

@@ -8,7 +8,7 @@ El diseño y la ubicación de los botones en la interfaz de nuestra aplicación 
 
 ##  Claridad en los iconos de los botones:
 
-Hemos escogido a conciencia los iconos de los botones utilizados en nuestra aplicación con el objetivo de garantizar la máxima claridad y comprensión por parte del usuario. Cada icono ha sido elegido no solo por su estética, sino también por su capacidad para servir como indicador claro de la función correspondiente. Creemos firmemente que una representación visual coherente y significativa de las acciones facilita una navegación intuitiva y reduce la carga cognitiva del usuario, promoviendo así una experiencia más fluida y satisfactoria.
+Hemos escogido a conciencia los iconos de los botones utilizados en nuestra aplicación con el objetivo de garantizar la máxima claridad y comprensión por parte del usuario. Cada icono ha sido elegido no solo por su estética, sino también por su capacidad para servir como indicador claro de la función correspondiente. Consideramos que una representación visual coherente y significativa de las acciones facilita una navegación intuitiva y reduce la carga cognitiva del usuario, promoviendo así una experiencia más fluida y satisfactoria.
 
 ##  Feedback visual en tiempo real:
 

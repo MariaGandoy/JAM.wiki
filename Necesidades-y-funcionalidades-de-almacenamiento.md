@@ -1,6 +1,6 @@
 Hemos identificado varias necesidades de almacenamiento esenciales para proporcionar una buena experiencia de usuario. Para atender estas necesidades, se han implementado diversas funcionalidades de almacenamiento local y en la nube, utilizando tecnologías optimizadas para dispositivos Android.
 
-##**Almacenamiento de Preferencias Locales**
+## **Almacenamiento de Preferencias Locales**
 Se ha implementado un sistema de almacenamiento de preferencias que guarda datos específicos del usuario y de la configuración de la aplicación. Utilizamos SharedPreferences, una solución para almacenar datos de preferencias de forma ligera. A través de la creación de un objeto SharedPreferencesHelper, facilitamos la gestión de estas preferencias con un acceso eficiente y seguro a los datos almacenados. Este helper tiene una instancia única con la que intentamos evitar conflictos y errores en el manejo de los datos.
 
 ## **Preferencias que se almacenan:**

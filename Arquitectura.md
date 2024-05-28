@@ -1,5 +1,5 @@
 # Versión final
-![Arquitectura02](https://github.com/MariaGandoy/JAM/assets/90551781/67285d09-9ebb-449d-9d9a-c59441a63c0c)
+![Arquitectura02](https://github.com/MariaGandoy/JAM/assets/90551781/9ff87f52-1a28-4a1d-8584-7cda06c1de7a)
 
 En este diagrama podemos ver la aproximación final del diagrama de arquitectura de la aplicación.
 
@@ -52,18 +52,13 @@ Ya pasando a la información almacenada para cada usuario se ha usado una Firest
 
 ### Activities y Fragments
 
-En las activities y fragments se define el comportamiento de cada una de las pantallas y componentes de la aplicación. Pero para el caso nos centraremos en tres de ellas.
+En las activities y fragments se define el comportamiento de cada una de las pantallas y componentes de la aplicación. Pero para el caso nos centraremos en dos de ellas.
 
-1. **MapSongFragment**
-
-Este fragment utiliza los servicios web de Spotify para que en un evento se pueda almacenar una canción.
-
-
-2. **LoginActivity**
+1. **LoginActivity**
 
 En esta actividad se hace uso de los servicios de autenticación de GoogleAuth para que los usuarios puedan utilizar sus cuentas de gmail para iniciar sesión. A nivel interno no se diferenciarán de usuarios que hayan optado por usar el registro in-app.
 
-3. **CamaraActivity**
+2. **CamaraActivity**
 
 Esta actividad implementa una cámara no nativa mediante _Camera 2 API_, esta nos permite incorporarle comportamientos integrados al propio ciclo de vida de la app. En concreto esta actividad se ha utilizado para añadir eventos de foto desde dicha actividad.
 

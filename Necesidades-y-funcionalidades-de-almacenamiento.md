@@ -10,6 +10,8 @@ _Configuración Última del Mapa:_ Almacenamos detalles como el nivel de zoom o 
 
 _Inicio de sesión automático_: Utilizamos "Shared Preferences" para almacenar de forma segura la sesión de usuarios que previamente han accedido con éxito. Al abrir la aplicación, se caemos en una "Splash Activity" que automáticamente redirige a los usuarios a la actividad principal si ya tienen sesión iniciada, en caso contrario, se les dirige a la pantalla para seleccionar el registro o inicio de sesión.
 
+_Ubicación compartida_: Hemos incorporado una opción que permite decidir si deseamos compartir la ubicación con los seguidores. Esta configuración ofrece la libertad de elegir cómo interactuar con los amigos manteniendo siempre tu privacidad a salvo.
+
 ## **Almacenamiento en la Nube con Firebase**
 Además del almacenamiento local, utilizamos Firebase para gestionar el almacenamiento en la nube de datos que necesitan ser accesibles por varios de los usuarios de la aplicación como los posts, las contraseñas y otros datos relevantes.
 

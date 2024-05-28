@@ -15,3 +15,19 @@ Esta última parte será reemplazada por la actualización de la base de datos e
 ## Servicio de almacenamiento 
 
 La aplicación mantendrá una comunicación con Firebase, en dónde se delegarán distintas funcionalidades, siendo así el servicio responsable de almacenar datos de los usuarios y distintas entidades.
+
+Estas llamadas se realizarán a lo largo de diversos componentes que requieran tanto realizar peticiones de escritura como de lectura, las funcionalidades que necesitan conexión a la base de datos serían las siguientes:
+
+* Gestión de usuarios, tanto para login como registro.
+* Compartir ubicación, la ubicación se almacena en base de datos.
+* Creación de grupos entre varios usuarios.
+* Crear eventos con texto, fotos o canciones en una ubicación.
+* Timeline de los eventos creados.
+
+Todas estas peticiones, tanto las de lectura como escritura, se han realizado de forma programática en sus componentes respectivos. Aunque adicionalmente en algunos casos se ha necesitado definir una corrutina debido a la naturaleza asíncrona de las peticiones a Firebase.
+
+## Detector de agitación
+
+La aplicación incluirá un detector de agitación para ofrecer al usuario la posibilidad de crear un evento de alerta en una ubicación, para todos sus contactos. Se ha implementado como una corrutina que se ejecute mientras se usa la app, de forma que siempre y cuando este abierta y se detecte una agitación por parte del usuario, se creará el evento.
+
+Esta corrutina a efectos técnicos va comparando el valor del acelerómetro en intervalos reducidos de tiempo para poder diferenciar si el usuario está caminando, corriendo o activamente agitando el dispositivo.

@@ -26,7 +26,7 @@ Estas llamadas se realizarán a lo largo de diversos componentes que requieran t
 
 Todas estas peticiones, tanto las de lectura como escritura, se han realizado de forma programática en sus componentes respectivos. Aunque adicionalmente en algunos casos se ha necesitado definir una corrutina debido a la naturaleza asíncrona de las peticiones a Firebase.
 
-## Detector de agitación
+## Detector de agitación(ShakerService)
 
 La aplicación incluirá un detector de agitación para ofrecer al usuario la posibilidad de crear un evento de alerta en una ubicación, para todos sus contactos. Se ha implementado como una corrutina que se ejecute mientras se usa la app, de forma que siempre y cuando este abierta y se detecte una agitación por parte del usuario, se creará el evento.
 

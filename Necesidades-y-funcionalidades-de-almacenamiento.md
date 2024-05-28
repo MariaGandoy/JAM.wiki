@@ -8,7 +8,11 @@ _Email del Último Usuario Logueado:_ Guardamos el email del último usuario que
 
 _Configuración Última del Mapa:_ Almacenamos detalles como el nivel de zoom o las coordenadas del último estado del mapa utilizado. Así nos aseguramos que cada vez que el usuario cambie de fragmento o actividad, el mapa cargue con la configuración establecida, la experiencia del usuario.
 
+_Inicio de sesión automático_: Utilizamos "Shared Preferences" para almacenar de forma segura la sesión de usuarios que previamente han accedido con éxito. Al abrir la aplicación, se caemos en una "Splash Activity" que automáticamente redirige a los usuarios a la actividad principal si ya tienen sesión iniciada, en caso contrario, se les dirige a la pantalla para seleccionar el registro o inicio de sesión.
+
 ## **Almacenamiento en la Nube con Firebase**
 Además del almacenamiento local, utilizamos Firebase para gestionar el almacenamiento en la nube de datos que necesitan ser accesibles por varios de los usuarios de la aplicación como los posts, las contraseñas y otros datos relevantes.
+
+
 
 

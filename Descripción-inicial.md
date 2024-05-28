@@ -11,7 +11,7 @@ Red social para compartir ubicación en tiempo real entre amigos, lugares de int
 * Leyenda con listado checkboxes en el mapa para visualizar los diferentes elementos (visualizar ubicación de amigos, visualizar puntos donde se ha compartido elementos multimedia, visualizar “eventos”, etc).
 * Compartir ubicación de un evento o lugar de interés durante un periodo de tiempo.
 * Compartir ubicación y notificar a usuarios seleccionados o grupos de amigos.
-* Añadir fotos, vídeos o notas de voz si es posible a las distintas ubicaciones.
+* Añadir texto, fotos o canciones a las distintas ubicaciones.
 * Iconos dinámicos en el mapa (si está corriendo un icono corriendo, si va en coche cambiar el icono a un coche).
 * Timeline de eventos.
 * Modificación de datos del usuario (nombre, apellidos, foto de perfil).
